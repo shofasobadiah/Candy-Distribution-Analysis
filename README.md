@@ -65,6 +65,19 @@ The business needs to understand whether its highest revenue-generating products
 - Product and division performance analysis.
 - Business insights and recommendations.
 
+## Dashboard Preview
+
+The Power BI dashboard consists of three interactive analytical views covering overall sales performance, business division performance, and individual product profitability.
+
+### 1. Dashboard Overview
+![Dashboard Overview](Screenshots/Dashboard-Overview.png)
+
+### 2. Division Performance
+![Division Performance](Screenshots/Division-Performance.png)
+
+### 3. Product Performance
+![Product Performance](Screenshots/Product-Performance.png)
+
 ## Author
 
 **Shofas Faith Obadiah**
