@@ -78,8 +78,13 @@ The Power BI dashboard consists of three interactive analytical views covering o
 ### 3. Product Performance
 ![Product Performance](Screenshots/Product-Performance.png)
 
-## Author
+## Project Author
 
-**Shofas Faith Obadiah**
+**Shofas Faith Obadiah**  
+**Data Analyst | Business Intelligence & Data-Driven Decision Making**
+
+Specialising in data analysis, business intelligence, data visualisation and performance reporting, with hands-on experience using Microsoft Excel, SQL, Power Query and Power BI to transform raw data into actionable business insights.
+
+**Project Focus:** Sales Performance Analysis | Product Profitability | Business Intelligence | Power BI Dashboard Development
 
 Aspiring Data Analyst | Excel | SQL | Power BI
